@@ -78,7 +78,7 @@ where country like 'united states%';
 
 
 select distinct country from layoff_staging2
-order by layoff_staging21 ;
+order by 1 ;
 
 select `date` ,
 str_to_date(`date`,'%m/%d/%Y')
